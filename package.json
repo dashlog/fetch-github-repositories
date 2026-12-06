@@ -47,10 +47,10 @@
   },
   "homepage": "https://github.com/dashlog/fetch-github-repositories#readme",
   "devDependencies": {
-    "@openally/config.eslint": "3.0.3",
-    "@openally/config.typescript": "^1.2.1",
+    "@openally/config.eslint": "3.1.0",
+    "@openally/config.typescript": "^2.0.0",
     "@types/http-link-header": "^1.0.7",
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "c8": "^12.0.0",
     "typescript": "7.0.2"
   },
