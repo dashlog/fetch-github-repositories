@@ -56,7 +56,7 @@
   },
   "dependencies": {
     "combine-async-iterators": "^3.0.0",
-    "http-link-header": "^1.1.3",
-    "undici": "8.13.1"
+    "http-link-header": "^2.0.0",
+    "undici": "8.14.0"
   }
 }
