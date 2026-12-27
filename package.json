@@ -52,7 +52,7 @@
     "@types/http-link-header": "^1.0.7",
     "@types/node": "26.6.12",
     "c8": "^12.0.0",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "dependencies": {
     "combine-async-iterators": "^3.0.0",
